@@ -6,6 +6,8 @@
 
 ## 6.0 预览版
 
+[下载 Mac 版（DMG）](https://github.com/liyc20010908-dot/OpenPadDisplay/releases/download/v6.0.0/OpenPadDisplay.dmg) · [下载平板版（APK）](https://github.com/liyc20010908-dot/OpenPadDisplay/releases/download/v6.0.0/OpenPadDisplay.apk) · [校验文件](https://github.com/liyc20010908-dot/OpenPadDisplay/releases/download/v6.0.0/SHA256SUMS.txt)
+
 | 设备 | 安装文件 | 目标环境 |
 | --- | --- | --- |
 | Mac | OpenPadDisplay.dmg | Apple 芯片，macOS 14 及以上，支持 H.264 硬编码 |
@@ -13,9 +15,15 @@
 
 以上为构建目标，未经全机型验证。暂不支持只能运行原生鸿蒙应用的设备、iPad、Windows 或 Intel Mac 安装包。普通 Wi-Fi 连接无需打开 USB 调试，也不用安装 Python、Xcode、ADB 或注册账号。
 
+## 已配对后怎么启动
+
+1. 在 Mac 按 **⌘ 空格**，输入 **OpenPadDisplay** 并按回车。若菜单栏已有双矩形图标，服务已经启动，点击图标后选择 **OpenPadDisplay 6.0** 可打开窗口。
+2. 打开平板上的 **OpenPadDisplay**，两端在同一可互访网络时，选择“自动”即可重连，无需重新扫码。若上次手动断开过，点“连接副屏”。
+3. 每次重新启动 Mac 端应用后，触控默认为关闭。要用平板控制 Mac，请勾选“允许平板触控副屏”，并在平板打开“触控 Mac”。
+
 ## 第一次连接
 
-1. 获取两个安装包并核对 SHA-256。若项目尚未提供预编译文件，请参考[构建指南](docs/BUILD.md)。在 Mac 打开 DMG，把应用拖入“应用程序”。本版仅本地签名，未经 Apple 公证。如果系统阻止打开，建议在可信的 Mac 本机构建，保留系统安全设置。
+1. 获取两个安装包并核对 SHA-256。自行编译请参考[构建指南](docs/BUILD.md)。在 Mac 打开 DMG，把应用拖入“应用程序”。本版仅本地签名，未经 Apple 公证。如果系统阻止打开，建议在可信的 Mac 本机构建，保留系统安全设置。
 2. 启动 OpenPadDisplay。菜单栏的双矩形图标可以重新打开窗口。核对本应用的本地网络授权与后台组件 Host 的传入连接请求。点“屏幕录制权限”，只为信任的应用授权。系统若要求重启应用，请从菜单栏退出再打开。
 3. 两台设备连到可以互访的同一局域网。Mac 选择 Wi-Fi 对应的私有 IPv4 地址，一般为 en0。点“刷新配对码”。二维码两分钟内有效，限用一次，请勿分享。
 4. 在平板安装 APK，允许使用相机，把完整二维码放在取景框中。若过期，先刷新 Mac 上的码，再点平板的“开启相机”。成功后会自动连接。无需每次扫码。
