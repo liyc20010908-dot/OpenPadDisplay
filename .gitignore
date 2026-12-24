@@ -1,0 +1,10 @@
+.build/
+dist/
+.DS_Store
+*.jks
+*.keystore
+*.key
+*.pem
+*.log
+.env*
+private/

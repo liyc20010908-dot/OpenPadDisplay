@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>OpenPadDisplay</string>
+<key>CFBundleIdentifier</key><string>org.openpaddisplay.host</string>
+<key>CFBundleName</key><string>OpenPadDisplay</string>
+<key>CFBundleIconFile</key><string>OpenPadDisplay.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>6.0</string>
+<key>CFBundleVersion</key><string>60</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>NSLocalNetworkUsageDescription</key><string>Discover paired tablets and stream your virtual display over your local network.</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Optional fallback for a paired tablet when Wi-Fi is unavailable.</string>
+<key>NSScreenCaptureUsageDescription</key><string>Share the OpenPadDisplay virtual display with a paired tablet.</string>
+</dict></plist>
